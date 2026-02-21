@@ -1,0 +1,50 @@
+body
+{
+    background-color: rgb(37, 13, 59);
+}
+#conteiner{
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: space-around;
+    color: aliceblue;
+    border: none;
+}
+body{
+    text-align: center;
+}
+button{
+    background-color:rgb(37, 13, 59) ;
+    padding: 2px;
+    margin: 5px;
+    color:rgb(255, 255, 255)
+}
+.scoreoutlet{
+    padding: 40px;
+    background-color: black;
+    margin:auto auto ;
+}
+.center{
+    text-align: center;
+}
+p
+{
+    color: rgb(167, 2, 2);
+    font-weight: 600;
+    font-size: 80px;
+    font-family:'digital-clock-font' ;
+}
+#resetbtn
+{
+    padding: 20px 40px;
+}
+button
+{
+    padding: 15px;
+    margin: 8px 1px;
+    border-radius: 10px;
+    border: solid 1px;
+}
+@font-face {
+    font-family: 'digital-clock-font';
+    src: url(./digital-7/digital-7\ \(mono\ italic\).ttf);
+}
